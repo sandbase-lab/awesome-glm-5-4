@@ -2,11 +2,11 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 18 条 GLM-5.4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GLM-5.4 一键 **复刻**。第一次写 GLM-5.4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 19 条 GLM-5.4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GLM-5.4 一键 **复刻**。第一次写 GLM-5.4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (7)
+- [3D 场景](#3d-scene) (8)
 - [动效](#motion-graphics) (1)
 - [游戏](#game) (2)
 - [产品界面](#ui-demo) (1)
@@ -119,6 +119,19 @@ prompt in the reply 👇
 GLM-5.4 自己调用 Blender 建了完整 3D 场景（鹈鹕、单车、公路、海、远山），自己看画面调运镜，自己写脚本生成配乐，自己跑渲染出片。
 
 没提的要求，它自己补上了。这大概就是"泛 Coding"——模型直接用代码去调用工具完成创作，而不只是聊天。
+```
+
+### Three.js 中鹈鹕开拖拉机耕田动画
+
+[@mhgd3250905](https://x.com/mhgd3250905/status/2128020925648183591) · [观看](https://www.sandbase.ai/lab/media/x/glm-5-4/2128020925648183591/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128020925648183591?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-glm-5-4&utm_content=prompt-index)
+
+```text
+说个暴论：GLM5.4目前或许真的在帮助智谱慢慢夺回国模第一的宝座
+
+依旧是24min，3%周额度
+
+依旧是简陋的提示词：
+使用Three JS 3D 帮我制作一个鹈鹕开着拖拉机耕田的动画
 ```
 
 <a id="motion-graphics"></a>

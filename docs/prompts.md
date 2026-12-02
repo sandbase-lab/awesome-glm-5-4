@@ -2,11 +2,11 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-18 GLM-5.4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GLM-5.4 on SandBase Lab. New to prompting GLM-5.4? Start with the [prompt guide](prompt-guide.md).
+19 GLM-5.4 videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with GLM-5.4 on SandBase Lab. New to prompting GLM-5.4? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (7)
+- [3D scenes](#3d-scene) (8)
 - [Motion graphics](#motion-graphics) (1)
 - [Games](#game) (2)
 - [Product UI](#ui-demo) (1)
@@ -119,6 +119,19 @@ prompt in the reply 👇
 GLM-5.4 自己调用 Blender 建了完整 3D 场景（鹈鹕、单车、公路、海、远山），自己看画面调运镜，自己写脚本生成配乐，自己跑渲染出片。
 
 没提的要求，它自己补上了。这大概就是"泛 Coding"——模型直接用代码去调用工具完成创作，而不只是聊天。
+```
+
+### Pelican driving a tractor in Three.js
+
+[@mhgd3250905](https://x.com/mhgd3250905/status/2128020925648183591) · [Watch](https://www.sandbase.ai/lab/media/x/glm-5-4/2128020925648183591/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128020925648183591?utm_source=github&utm_medium=docs&utm_campaign=awesome-glm-5-4&utm_content=prompt-index)
+
+```text
+说个暴论：GLM5.4目前或许真的在帮助智谱慢慢夺回国模第一的宝座
+
+依旧是24min，3%周额度
+
+依旧是简陋的提示词：
+使用Three JS 3D 帮我制作一个鹈鹕开着拖拉机耕田的动画
 ```
 
 <a id="motion-graphics"></a>

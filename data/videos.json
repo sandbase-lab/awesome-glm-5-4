@@ -320,7 +320,7 @@
   "durationMs": 14000,
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124754993353719994/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124754993353719994/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2124754993353719994"
  },
@@ -537,7 +537,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124773787006840914/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124773787006840914/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2124773787006840914"
  },
@@ -1190,7 +1190,7 @@
   "durationMs": 30000,
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124891677362200902/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124891677362200902/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2124891677362200902"
  },
@@ -1354,7 +1354,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124937274148499896/video.mp4",
   "promptShared": true,
   "promptText": "GLM 5.4: Winterlicht a Christmas theme Diorama.\n\nAgain Max reasoning level, this took forever. \nIn general I see that a second turn is nearly always needed to fix up some parts, but the overall result is pretty good.\n\nPrompt below, based on @ItsmeAjayKV idea! 👇",
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2124937274148499896/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2124937274148499896"
  },
@@ -1702,24 +1702,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2125259890658865446/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2125259890658865446"
- },
- {
-  "id": "2125265480302711105",
-  "title": "A Diablo 3 style video game",
-  "title_zh": "暗黑破坏神3风格动作视频游戏",
-  "category": "game",
-  "author": {
-   "handle": "Samking207",
-   "name": "SK"
-  },
-  "postUrl": "https://x.com/Samking207/status/2125265480302711105",
-  "createdAt": "2026-11-24T16:29:10.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2125265480302711105/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2125265480302711105/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2125265480302711105"
  },
  {
   "id": "2125300216257749281",
@@ -2103,24 +2085,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2126708948791071003"
  },
  {
-  "id": "2126896181951291868",
-  "title": "3D pixel art diorama generation model comparison",
-  "title_zh": "3D像素风立体微缩场景生成对比",
-  "category": "comparison",
-  "author": {
-   "handle": "ItsmeAjayKV",
-   "name": "AJ"
-  },
-  "postUrl": "https://x.com/ItsmeAjayKV/status/2126896181951291868",
-  "createdAt": "2026-11-29T04:29:00.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2126896181951291868/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2126896181951291868/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2126896181951291868"
- },
- {
   "id": "2126929825944486301",
   "title": "3D animation of a pelican riding a bicycle",
   "title_zh": "鹈鹕骑自行车的3D动画",
@@ -2156,6 +2120,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2126970009264243006/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2126970009264243006"
+ },
+ {
+  "id": "2126971761770332168",
+  "title": "Comparison of GLM 5.4 Max and DeepSeek V4.1 Flash",
+  "title_zh": "GLM 5.4 Max与DeepSeek-V4.1 Flash效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "BilalGreyrat",
+   "name": "Kairoth"
+  },
+  "postUrl": "https://x.com/BilalGreyrat/status/2126971761770332168",
+  "createdAt": "2026-11-29T09:29:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2126896181951291868/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2126896181951291868/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2126971761770332168"
  },
  {
   "id": "2127050182949011562",
@@ -2263,7 +2245,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127722538943840301/video.mp4",
   "promptShared": true,
   "promptText": "this is certified gold\n\ni gave Step 5 and GLM 5.4 the same job:\nbuild an open-world hang glider game\n\none prompt, one HTML file, Three.js from a CDN\nno external models or textures\n\n• the world\n\n> a spring valley on a sunny morning\n> lavender and wheat fields, forests\n> a river with a waterfall\n> a village with windmills and a castle ruin\n\n• the flight\n\n> W and S to pitch, A and D to turn, shift to dive\n> warm air columns lift you higher\n> rings to fly through for points\n> soft landing and restart\n\n• the game on top\n\n> 8 landmarks to discover\n> each one opens a title card and fills in the map\n> HUD with altitude, speed, progress and a minimap\n> sheep run when you fly low\n> target: 60 fps\n\nthe prompt ended with a self-check:\nmake all 8 landmarks reachable,\ntest every control and fix whatever fails\n\n• the results\n\nGLM 5.4 -> 15 minutes, more of the limit gone\nStep 5 -> 19 minutes, working on the first try\n\nboth builds are in the video\nwhich one handled it better?",
-  "featured": null,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127722538943840301/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127722538943840301"
  },
@@ -2286,6 +2268,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127789072928121336"
  },
  {
+  "id": "2127798538591682566",
+  "title": "Floating 3D diorama of a fairytale castle",
+  "title_zh": "童话风格漂浮城堡三维模型",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Samking207",
+   "name": "SK"
+  },
+  "postUrl": "https://x.com/Samking207/status/2127798538591682566",
+  "createdAt": "2026-12-01T16:14:38.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127798538591682566/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127798538591682566/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127798538591682566"
+ },
+ {
   "id": "2127848839260336594",
   "title": "Koi pond rendered in Three.js",
   "title_zh": "Three.js锦鲤池渲染效果",
@@ -2302,5 +2302,222 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127848839260336594/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127848839260336594"
+ },
+ {
+  "id": "2127943011049095610",
+  "title": "Island lagoon generation comparison between Step 5 and GLM 5.4",
+  "title_zh": "Step 5与GLM 5.4生成海浪岛屿对比",
+  "category": "comparison",
+  "author": {
+   "handle": "ItsmeAjayKV",
+   "name": "AJ"
+  },
+  "postUrl": "https://x.com/ItsmeAjayKV/status/2127943011049095610",
+  "createdAt": "2026-12-02T01:48:43.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127943011049095610/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127943011049095610/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127943011049095610"
+ },
+ {
+  "id": "2127987875471876589",
+  "title": "Multi-agent Blender scene created with GLM 5.4",
+  "title_zh": "使用GLM 5.4在Blender中生成的多智能体场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "SPAC89",
+   "name": "Iam_"
+  },
+  "postUrl": "https://x.com/SPAC89/status/2127987875471876589",
+  "createdAt": "2026-12-02T04:47:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127987875471876589/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127987875471876589/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127987875471876589"
+ },
+ {
+  "id": "2128012416877199705",
+  "title": "Skiing game comparison between GLM-5.4 and GLM-5.3",
+  "title_zh": "GLM-5.4与GLM-5.3滑雪游戏对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Intelligence_ai",
+   "name": "Intelligence (DesignArena)"
+  },
+  "postUrl": "https://x.com/Intelligence_ai/status/2128012416877199705",
+  "createdAt": "2026-12-02T06:24:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128012416877199705/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128012416877199705/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128012416877199705"
+ },
+ {
+  "id": "2128012653297651752",
+  "title": "3D running cheetah comparison between Step 5 and GLM-5.4",
+  "title_zh": "Step 5与GLM-5.4奔跑猎豹3D生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "AIMind_Ai",
+   "name": "AiMind"
+  },
+  "postUrl": "https://x.com/AIMind_Ai/status/2128012653297651752",
+  "createdAt": "2026-12-02T06:25:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128012653297651752/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128012653297651752/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128012653297651752"
+ },
+ {
+  "id": "2128012667973718437",
+  "title": "Building a 3D boat sailing game",
+  "title_zh": "使用代码构建3D帆船航海游戏",
+  "category": "game",
+  "author": {
+   "handle": "debugsenpai",
+   "name": "Jigs"
+  },
+  "postUrl": "https://x.com/debugsenpai/status/2128012667973718437",
+  "createdAt": "2026-12-02T06:25:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128012667973718437/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128012667973718437/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128012667973718437"
+ },
+ {
+  "id": "2128020925648183591",
+  "title": "Pelican driving a tractor in Three.js",
+  "title_zh": "Three.js 中鹈鹕开拖拉机耕田动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "mhgd3250905",
+   "name": "uuugk（无 CD， 关必回）"
+  },
+  "postUrl": "https://x.com/mhgd3250905/status/2128020925648183591",
+  "createdAt": "2026-12-02T06:58:20.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128020925648183591/video.mp4",
+  "promptShared": true,
+  "promptText": "说个暴论：GLM5.4目前或许真的在帮助智谱慢慢夺回国模第一的宝座\n\n依旧是24min，3%周额度\n\n依旧是简陋的提示词：\n使用Three JS 3D 帮我制作一个鹈鹕开着拖拉机耕田的动画",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128020925648183591/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128020925648183591"
+ },
+ {
+  "id": "2128071462351479277",
+  "title": "Voxel pagoda garden generated by GLM 5.4",
+  "title_zh": "GLM 5.4生成的体素宝塔花园",
+  "category": "3d-scene",
+  "author": {
+   "handle": "notjazii",
+   "name": "J A Z I I"
+  },
+  "postUrl": "https://x.com/notjazii/status/2128071462351479277",
+  "createdAt": "2026-12-02T10:19:08.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128071462351479277/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128071462351479277/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128071462351479277"
+ },
+ {
+  "id": "2128088963038789942",
+  "title": "Three.js challenge comparison between GLM-5.4 and GLM-5.3",
+  "title_zh": "GLM-5.4与GLM-5.3的Three.js测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "LatentOperatorX",
+   "name": "Latent Operator"
+  },
+  "postUrl": "https://x.com/LatentOperatorX/status/2128088963038789942",
+  "createdAt": "2026-12-02T11:28:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128088963038789942/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128088963038789942/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128088963038789942"
+ },
+ {
+  "id": "2128119771191480728",
+  "title": "Browser FPS pixel-art rooftop shooter gameplay",
+  "title_zh": "像素风天台射击网页 FPS 游戏演示",
+  "category": "game",
+  "author": {
+   "handle": "Charl1ehimself",
+   "name": "Charlie"
+  },
+  "postUrl": "https://x.com/Charl1ehimself/status/2128119771191480728",
+  "createdAt": "2026-12-02T13:31:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128119771191480728/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128119771191480728/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128119771191480728"
+ },
+ {
+  "id": "2128143662949319120",
+  "title": "Cheetah safari 3D scene made with GLM-5.4",
+  "title_zh": "使用 GLM-5.4 制作的猎豹野外场景演示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Samking207",
+   "name": "SK"
+  },
+  "postUrl": "https://x.com/Samking207/status/2128143662949319120",
+  "createdAt": "2026-12-02T15:06:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128143662949319120/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128143662949319120/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128143662949319120"
+ },
+ {
+  "id": "2128169163558732206",
+  "title": "Rooster run prompt comparison between GLM 5.4 and Step 5",
+  "title_zh": "GLM 5.4与Step 5公鸡奔跑提示词对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128169163558732206",
+  "createdAt": "2026-12-02T16:47:22.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128169163558732206/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128169163558732206/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128169163558732206"
+ },
+ {
+  "id": "2128202600898236527",
+  "title": "Adding a command palette to a Next.js app",
+  "title_zh": "为Next.js应用添加快捷命令面板",
+  "category": "ui-demo",
+  "author": {
+   "handle": "Astrodevil_",
+   "name": "Mr. Ånand"
+  },
+  "postUrl": "https://x.com/Astrodevil_/status/2128202600898236527",
+  "createdAt": "2026-12-02T19:00:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128202600898236527/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128202600898236527/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128202600898236527"
  }
 ]
