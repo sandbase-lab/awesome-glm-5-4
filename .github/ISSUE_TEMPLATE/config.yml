@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Watch and recreate the videos on SandBase Lab / 在 SandBase Lab 观看并复刻
+    url: https://www.sandbase.ai/lab/ai-videos/glm-5-4?utm_source=github&utm_medium=issue&utm_campaign=awesome-glm-5-4
+    about: Full-size playback, prompts and one-click Recreate with GLM-5.4. / 大屏播放、提示词和一键复刻。
+  - name: Run GLM-5.4 / 调用 GLM-5.4
+    url: https://www.sandbase.ai/model/z-ai/glm-5.4?utm_source=github&utm_medium=issue&utm_campaign=awesome-glm-5-4
+    about: Model page with pricing and API access on SandBase. / SandBase 模型页：价格与 API。
