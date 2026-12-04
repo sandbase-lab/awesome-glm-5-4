@@ -2245,7 +2245,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127722538943840301/video.mp4",
   "promptShared": true,
   "promptText": "this is certified gold\n\ni gave Step 5 and GLM 5.4 the same job:\nbuild an open-world hang glider game\n\none prompt, one HTML file, Three.js from a CDN\nno external models or textures\n\n• the world\n\n> a spring valley on a sunny morning\n> lavender and wheat fields, forests\n> a river with a waterfall\n> a village with windmills and a castle ruin\n\n• the flight\n\n> W and S to pitch, A and D to turn, shift to dive\n> warm air columns lift you higher\n> rings to fly through for points\n> soft landing and restart\n\n• the game on top\n\n> 8 landmarks to discover\n> each one opens a title card and fills in the map\n> HUD with altitude, speed, progress and a minimap\n> sheep run when you fly low\n> target: 60 fps\n\nthe prompt ended with a self-check:\nmake all 8 landmarks reachable,\ntest every control and fix whatever fails\n\n• the results\n\nGLM 5.4 -> 15 minutes, more of the limit gone\nStep 5 -> 19 minutes, working on the first try\n\nboth builds are in the video\nwhich one handled it better?",
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2127722538943840301/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2127722538943840301"
  },
@@ -2462,7 +2462,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128119771191480728/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128119771191480728/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128119771191480728"
  },
@@ -2519,5 +2519,151 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128202600898236527/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128202600898236527"
+ },
+ {
+  "id": "2128345675658047636",
+  "title": "Comparing 3D watch models built from drawings",
+  "title_zh": "基于图纸生成 3D 手表的对比测试",
+  "category": "comparison",
+  "author": {
+   "handle": "0xWast3",
+   "name": "wast3"
+  },
+  "postUrl": "https://x.com/0xWast3/status/2128345675658047636",
+  "createdAt": "2026-12-03T04:28:46.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128345675658047636/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128345675658047636/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128345675658047636"
+ },
+ {
+  "id": "2128352510499008922",
+  "title": "Ergo 1.1T compared with GLM models",
+  "title_zh": "Ergo 1.1T 与 GLM 模型生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "u1tra_instinct",
+   "name": "keys 🧪"
+  },
+  "postUrl": "https://x.com/u1tra_instinct/status/2128352510499008922",
+  "createdAt": "2026-12-03T04:55:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128352510499008922/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128352510499008922/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128352510499008922"
+ },
+ {
+  "id": "2128439718513914203",
+  "title": "Kite bell chasing game model comparison",
+  "title_zh": "放风筝追铃铛游戏模型对比",
+  "category": "comparison",
+  "author": {
+   "handle": "happycapyai",
+   "name": "Happycapy"
+  },
+  "postUrl": "https://x.com/happycapyai/status/2128439718513914203",
+  "createdAt": "2026-12-03T10:42:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128439718513914203/video.mp4",
+  "promptShared": true,
+  "promptText": "GLM-5.4 @Zai_org is live on Happycapy. It can build a 3D scene from a reference image, then check its own renders and refine the details.\n\nWe asked both models to build a game where you chase bells from kite to kite.\n\nGLM-5.4: $17.96\nGPT-6.2 Astra: $38.27\n\nCan you spot the $20 difference? Full prompt in the comments 👇",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128439718513914203/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128439718513914203"
+ },
+ {
+  "id": "2128462538581200910",
+  "title": "WebGL2 kaleidoscope demo generated with MiniMax M4 Max",
+  "title_zh": "MiniMax M4 Max直出的WebGL2万花筒演示",
+  "category": "particles",
+  "author": {
+   "handle": "Yangtianpro",
+   "name": "仰天Pro"
+  },
+  "postUrl": "https://x.com/Yangtianpro/status/2128462538581200910",
+  "createdAt": "2026-12-03T12:13:08.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128454507181060483/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128454507181060483/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128462538581200910"
+ },
+ {
+  "id": "2128508162974335063",
+  "title": "Sea of clouds 3D animation test comparison",
+  "title_zh": "云海场景 3D 动画测试效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "xulijian1994",
+   "name": "Kxians"
+  },
+  "postUrl": "https://x.com/xulijian1994/status/2128508162974335063",
+  "createdAt": "2026-12-03T15:14:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128508162974335063/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128508162974335063/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128508162974335063"
+ },
+ {
+  "id": "2128511706733388087",
+  "title": "2D animation of a pelican riding a bicycle",
+  "title_zh": "鹈鹕骑自行车的 2D 动画对比",
+  "category": "comparison",
+  "author": {
+   "handle": "YxzRainy",
+   "name": "兴雨"
+  },
+  "postUrl": "https://x.com/YxzRainy/status/2128511706733388087",
+  "createdAt": "2026-12-03T15:28:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128511706733388087/video.mp4",
+  "promptShared": true,
+  "promptText": "同一个提示词：用 SVG 绘制一只鹈鹕骑自行车的 2D 动画\n\nMiniMax M4：6 分 31 秒，不仅速度第一，感觉财富也第一，骑车兜风还带条鱼，一看就是不用上班还财富自由的主👍\n\nQwen4 Max：8 分 29 秒，最惊艳且效果最好的一只鹈鹕，动作、环境、网页 UI 都最完整，踩踏板和摆臂也很自然，骑行姿态最完整，唯一问题就是车把矮了点...\n\nGLM-5.4：13 分 07 秒，自行车极简得有点过头了，人体工学直接省略，鹈鹕还一边通勤一边干饭，中规中矩吧\n\nDeepSeek V4.1 F Max：16 分 57 秒，深度求索了半天搞出来的鹈鹕缺胳膊少腿的，实在有点不忍直视....好在车架结构最完整\n\n总结：\nM4 已经财富自由，Qwen 惊艳全场，\nGLM 骑车干饭，DeepSeek 带伤参赛🤣",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/qwen4-max/2128511706733388087/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128511706733388087"
+ },
+ {
+  "id": "2128541329864917399",
+  "title": "Interactive HTML visual style guide from gameplay trailer",
+  "title_zh": "从游戏预告生成的交互式HTML风格指南",
+  "category": "ui-demo",
+  "author": {
+   "handle": "cleavey1985",
+   "name": "Chris Levy"
+  },
+  "postUrl": "https://x.com/cleavey1985/status/2128541329864917399",
+  "createdAt": "2026-12-03T17:26:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128541329864917399/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128541329864917399/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128541329864917399"
+ },
+ {
+  "id": "2128542547433632199",
+  "title": "Viking fjord scene with longship and water",
+  "title_zh": "维京峡湾长船与金色水面场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "DarthJML",
+   "name": "Cyber Viking Johnny"
+  },
+  "postUrl": "https://x.com/DarthJML/status/2128542547433632199",
+  "createdAt": "2026-12-03T17:31:04.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128542547433632199/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/glm-5-4/2128542547433632199/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128542547433632199"
  }
 ]

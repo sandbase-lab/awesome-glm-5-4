@@ -2,7 +2,7 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 19 条 GLM-5.4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GLM-5.4 一键 **复刻**。第一次写 GLM-5.4 提示词？先看 [提示词写法](prompt-guide.md)。
+共 21 条 GLM-5.4 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 GLM-5.4 一键 **复刻**。第一次写 GLM-5.4 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
@@ -11,7 +11,7 @@
 - [游戏](#game) (2)
 - [产品界面](#ui-demo) (1)
 - [粒子与形状](#particles) (1)
-- [测试对比](#comparison) (6)
+- [测试对比](#comparison) (8)
 
 <a id="3d-scene"></a>
 
@@ -393,4 +393,39 @@ you can really tell models apart when you ask them to make something move.
 step 5 is LIVE today. give it a physics prompt and see how it does.
 
 which one would you pick?
+```
+
+### 放风筝追铃铛游戏模型对比
+
+[@happycapyai](https://x.com/happycapyai/status/2128439718513914203) · [观看](https://www.sandbase.ai/lab/media/x/glm-5-4/2128439718513914203/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128439718513914203?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-glm-5-4&utm_content=prompt-index)
+
+```text
+GLM-5.4 @Zai_org is live on Happycapy. It can build a 3D scene from a reference image, then check its own renders and refine the details.
+
+We asked both models to build a game where you chase bells from kite to kite.
+
+GLM-5.4: $17.96
+GPT-6.2 Astra: $38.27
+
+Can you spot the $20 difference? Full prompt in the comments 👇
+```
+
+### 鹈鹕骑自行车的 2D 动画对比
+
+[@YxzRainy](https://x.com/YxzRainy/status/2128511706733388087) · [观看](https://www.sandbase.ai/lab/media/x/qwen4-max/2128511706733388087/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/glm-5-4/2128511706733388087?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-glm-5-4&utm_content=prompt-index)
+
+```text
+同一个提示词：用 SVG 绘制一只鹈鹕骑自行车的 2D 动画
+
+MiniMax M4：6 分 31 秒，不仅速度第一，感觉财富也第一，骑车兜风还带条鱼，一看就是不用上班还财富自由的主👍
+
+Qwen4 Max：8 分 29 秒，最惊艳且效果最好的一只鹈鹕，动作、环境、网页 UI 都最完整，踩踏板和摆臂也很自然，骑行姿态最完整，唯一问题就是车把矮了点...
+
+GLM-5.4：13 分 07 秒，自行车极简得有点过头了，人体工学直接省略，鹈鹕还一边通勤一边干饭，中规中矩吧
+
+DeepSeek V4.1 F Max：16 分 57 秒，深度求索了半天搞出来的鹈鹕缺胳膊少腿的，实在有点不忍直视....好在车架结构最完整
+
+总结：
+M4 已经财富自由，Qwen 惊艳全场，
+GLM 骑车干饭，DeepSeek 带伤参赛🤣
 ```
